@@ -1,0 +1,269 @@
+/**
+ * Theme Name: CarFind B2B Marketplace
+ * Theme URI: https://carfind.local
+ * Description: Standalone Custom B2B Directory & Marketplace Theme with AI Matchmaker Engine
+ * Author: CarFind Team
+ * Version: 1.0.0
+ * Text Domain: carfind
+ */
+
+:root {
+    --cf-primary: #0f172a;
+    --cf-accent: #2563eb;
+    --cf-accent-hover: #1d4ed8;
+    --cf-success: #10b981;
+    --cf-card-bg: #ffffff;
+    --cf-body-bg: #f8fafc;
+}
+
+body {
+    background-color: var(--cf-body-bg) !important;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #1e293b;
+}
+
+/* Standalone Header Navbar */
+.cf-navbar {
+    background-color: #0f172a;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.cf-navbar .navbar-nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.25rem;
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.cf-navbar .navbar-nav li,
+.cf-navbar .navbar-nav .menu-item {
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.cf-navbar .navbar-nav a,
+.cf-navbar .nav-link {
+    color: rgba(255, 255, 255, 0.85) !important;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.5rem 1rem !important;
+    border-radius: 2rem;
+    text-decoration: none !important;
+    transition: all 0.2s ease;
+    display: inline-block;
+}
+
+.cf-navbar .navbar-nav a:hover,
+.cf-navbar .navbar-nav .current-menu-item > a,
+.cf-navbar .navbar-nav .current-post-ancestor > a,
+.cf-navbar .nav-link:hover,
+.cf-navbar .nav-link.active {
+    color: #ffffff !important;
+    background-color: rgba(255, 255, 255, 0.15) !important;
+}
+
+/* Full Width Hero Header */
+.cf-hero-full {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    color: #ffffff;
+    padding: 3.5rem 0;
+    width: 100%;
+    margin-bottom: 2rem;
+}
+
+.cf-hero-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+/* Horizontal Filter Bar */
+.cf-filter-bar {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 1rem;
+    padding: 1.25rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+/* Full-Width Row Cards */
+.cf-row-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    transition: all 0.25s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+.cf-row-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px -5px rgba(15, 23, 42, 0.1);
+    border-color: #cbd5e1;
+}
+
+/* Badges & Pills */
+.cf-badge-verified {
+    background-color: #ecfdf5;
+    color: #059669;
+    font-weight: 600;
+    font-size: 0.75rem;
+    padding: 0.35rem 0.65rem;
+    border-radius: 2rem;
+    border: 1px solid #a7f3d0;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.cf-rating-box {
+    background-color: #fef3c7;
+    color: #b45309;
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 0.25rem 0.6rem;
+    border-radius: 0.5rem;
+    display: inline-flex;
+    align-items: center;
+}
+
+.cf-metric-pill {
+    background-color: #f1f5f9;
+    color: #334155;
+    font-size: 0.8rem;
+    font-weight: 500;
+    padding: 0.35rem 0.75rem;
+    border-radius: 0.5rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.cf-price-tag {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #059669;
+}
+
+.cf-avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 0.75rem;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+/* Refined Footer Styling & WordPress Nav Menu Overrides */
+.cf-footer {
+    background-color: #0f172a;
+    color: #94a3b8;
+    padding-top: 4rem;
+    padding-bottom: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.cf-footer h5 {
+    color: #ffffff;
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 1.25rem;
+}
+
+.cf-footer ul,
+.cf-footer .menu {
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.cf-footer li,
+.cf-footer .menu-item {
+    margin-bottom: 0.65rem;
+    list-style: none !important;
+}
+
+.cf-footer a {
+    color: #94a3b8 !important;
+    text-decoration: none !important;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    display: inline-block;
+}
+
+.cf-footer a:hover {
+    color: #ffffff !important;
+    transform: translateX(3px);
+}
+
+/* Category Tile & Card Enhancements */
+.hover-primary {
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    cursor: pointer;
+}
+
+.hover-primary:hover {
+    transform: translateY(-5px) !important;
+    box-shadow: 0 14px 28px -8px rgba(37, 99, 235, 0.15), 0 4px 12px -2px rgba(15, 23, 42, 0.08) !important;
+    border-color: rgba(37, 99, 235, 0.4) !important;
+}
+
+.hover-primary:hover .avatar {
+    transform: scale(1.08);
+    transition: transform 0.3s ease;
+}
+
+/* Section Title Accents */
+.max-w-700 {
+    max-width: 700px;
+}
+
+.backdrop-blur {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+/* Card Badge Animations */
+.cf-badge-verified {
+    transition: all 0.2s ease;
+}
+
+.cf-badge-verified:hover {
+    background-color: #d1fae5;
+    border-color: #34d399;
+}
+
+/* Contact Form 7 Reset & Clean Layout */
+.wpcf7 form p {
+    margin-bottom: 0 !important;
+}
+
+.wpcf7 .wpcf7-form-control-wrap {
+    display: block;
+}
+
+.wpcf7 .wpcf7-response-output {
+    margin: 1rem 0 0 0 !important;
+    padding: 0.75rem 1rem !important;
+    border-radius: 0.75rem !important;
+    font-size: 0.875rem !important;
+    font-weight: 500 !important;
+    border: 1px solid #10b981 !important;
+    background-color: #ecfdf5 !important;
+    color: #065f46 !important;
+}
+
+.wpcf7 .wpcf7-not-valid-tip {
+    font-size: 0.75rem !important;
+    color: #ef4444 !important;
+    margin-top: 0.25rem !important;
+}
